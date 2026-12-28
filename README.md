@@ -1,5 +1,7 @@
 <div align="center">
 
+**🇧🇷 Português** | [🇺🇸 English](./README.en.md)
+
 # Olá, eu sou Arthur Gaspar 👋
 
 ### Estudante e pesquisador
