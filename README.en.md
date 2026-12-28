@@ -4,7 +4,7 @@
 
 # Hi, I’m Arthur Gaspar 👋
 
-### Student, researcher and software developer
+### Student and researcher
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Chemistry+and+scientific+research;Turning+ideas+into+projects" alt="Typing SVG" />
 
