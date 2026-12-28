@@ -4,7 +4,7 @@
 
 ### Estudante e pesquisador
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Qu%C3%ADmica+e+pesquisa+cient%C3%ADfica;Desenvolvimento+de+software;Transformando+ideias+em+projetos" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Qu%C3%ADmica+e+pesquisa+cient%C3%ADfica;Transformando+ideias+em+projetos" alt="Typing SVG" />
 
 </div>
 
