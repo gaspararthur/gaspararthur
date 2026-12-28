@@ -2,9 +2,9 @@
 
 # Olá, eu sou Arthur Gaspar 👋
 
-### Estudante, pesquisador e um entusiasta na área da programação
+### Estudante, pesquisador e desenvolvedor de software
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=T%C3%A9cnico+em+Qu%C3%ADmica+no+IFMA;Criando+plugins%2C+sites+e+automa%C3%A7%C3%B5es;Transformando+ideias+em+projetos" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Qu%C3%ADmica+e+pesquisa+cient%C3%ADfica;Desenvolvimento+de+software;Transformando+ideias+em+projetos" alt="Typing SVG" />
 
 </div>
 
@@ -13,9 +13,10 @@
 ## 👨‍💻 Sobre mim
 
 - 🎓 Estudante do **Técnico em Química Integrado ao Ensino Médio — IFMA Campus Imperatriz**
-- 🔬 Desenvolvo projetos de pesquisa nas áreas de **fitoquímica, microbiologia e ecotoxicologia**
-- 🌐 Também desenvolvo sites, painéis administrativos e automações
-- 📚 Atualmente aprofundando meus conhecimentos em **Java, bancos de dados e arquitetura de software**
+- 🔬 Desenvolvo projetos de iniciação científica nas áreas de **fitoquímica, microbiologia e ecotoxicologia**
+- 📚 Fundador e desenvolvedor do **Trilha ENEM**, uma plataforma de preparação para vestibulares
+- 🌐 Desenvolvo aplicações web, sistemas administrativos e automações
+- 🖥️ Tenho interesse em infraestrutura, inteligência artificial e arquitetura de software
 - 🚀 Gosto de transformar ideias ambiciosas em projetos reais — às vezes com alguns bugs no caminho, para manter a humildade
 
 ---
@@ -24,8 +25,8 @@
 
 ## 📊 Estatísticas do GitHub
 
-<img height="180em" src="./profile/stats.svg" alt="Estatísticas do GitHub de Gaspar Arthur" />
-<img height="180em" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas por Gaspar Arthur" />
+<img height="180em" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
+<img height="180em" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas" />
 
 </div>
 
@@ -35,14 +36,13 @@
 
 ## 🧰 Tecnologias e ferramentas
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css&perline=4" alt="Linguagens que uso nos meus projetos" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,postgres,supabase,docker,linux,git,github,vscode&perline=6" alt="Tecnologias e ferramentas utilizadas nos meus projetos" />
 
 <br><br>
 
 ![Minecraft](https://img.shields.io/badge/Minecraft_Plugins-62B47A?style=for-the-badge&logo=minecraft&logoColor=white)
 ![Spigot](https://img.shields.io/badge/Spigot-ED8106?style=for-the-badge&logo=spigotmc&logoColor=white)
 ![ProtocolLib](https://img.shields.io/badge/ProtocolLib-2F81F7?style=for-the-badge)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 </div>
 
@@ -54,18 +54,18 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 Skylix Network
+### 📚 Trilha ENEM
 
-Rede de Minecraft com arquitetura modular em estágio inicial, sistema de login, lobby, SkyWars, cosméticos, clãs, caixas misteriosas e integração com bancos de dados.
+Plataforma educacional em desenvolvimento, voltada à preparação para o ENEM e demais vestibulares, com cronogramas adaptativos, questões, simulados e acompanhamento de desempenho.
 
-**Tecnologias:** Java, Maven, Spigot, ProtocolLib, PlaceholderAPI, MySQL e SQLite.
+[Conhecer a plataforma](https://trilha-enem.app.br/)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔬 Pesquisa científica
 
-Projetos envolvendo plantas do IFMA, extração de compostos, caracterização fitoquímica, atividade antimicrobiana e ensaios ecotoxicológicos.
+Projetos de iniciação científica no IFMA envolvendo plantas, extração de compostos, caracterização fitoquímica, atividade antimicrobiana e ensaios ecotoxicológicos.
 
 **Áreas:** Química, microbiologia, botânica e análise de dados.
 
@@ -88,6 +88,26 @@ Site institucional e painel administrativo para gerenciamento de clientes, pagam
 Experimentos com agentes, integração entre modelos de IA, ferramentas de desenvolvimento e controle remoto de ambientes de programação.
 
 **Foco:** produtividade, desenvolvimento assistido e automação de fluxos.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 Skylix Network
+
+Rede de Minecraft com arquitetura modular em estágio inicial, sistema de login, lobby, SkyWars, cosméticos, clãs e integração com bancos de dados.
+
+**Tecnologias:** Java, Maven, Spigot, ProtocolLib, PlaceholderAPI, MySQL e SQLite.
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Portfólio pessoal
+
+Registro da minha trajetória acadêmica, projetos, experiências e atividades de pesquisa.
+
+[Visitar portfólio](https://gaspararthur.github.io/)
 
 </td>
 </tr>
@@ -114,10 +134,16 @@ Experimentos com agentes, integração entre modelos de IA, ferramentas de desen
 ## 🌐 Onde me encontrar
 
 <a href="https://gaspararthur.github.io/">
-  <img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
 </a>
 <a href="https://www.linkedin.com/in/arthur-santana-gaspar-lima-293b7a251/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://trilha-enem.app.br/">
+  <img src="https://img.shields.io/badge/Trilha_ENEM-2563EB?style=for-the-badge&logo=bookstack&logoColor=white" alt="Trilha ENEM" />
+</a>
+<a href="mailto:gaspar.arthur@acad.ifma.edu.br">
+  <img src="https://img.shields.io/badge/E--mail_acad%C3%AAmico-4285F4?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail acadêmico" />
 </a>
 <a href="https://www.instagram.com/gaspar.arthur_/">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
