@@ -2,7 +2,7 @@
 
 # Olá, eu sou Arthur Gaspar 👋
 
-### Estudante, pesquisador e desenvolvedor de software
+### Estudante e pesquisador
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Qu%C3%ADmica+e+pesquisa+cient%C3%ADfica;Desenvolvimento+de+software;Transformando+ideias+em+projetos" alt="Typing SVG" />
 
@@ -14,7 +14,7 @@
 
 - 🎓 Estudante do **Técnico em Química Integrado ao Ensino Médio — IFMA Campus Imperatriz**
 - 🔬 Desenvolvo projetos de iniciação científica nas áreas de **fitoquímica, microbiologia e ecotoxicologia**
-- 📚 Fundador e desenvolvedor do **Trilha ENEM**, uma plataforma de preparação para vestibulares
+- 📚 Fundador do **Trilha ENEM**, uma plataforma de preparação para vestibulares
 - 🌐 Desenvolvo aplicações web, sistemas administrativos e automações
 - 🖥️ Tenho interesse em infraestrutura, inteligência artificial e arquitetura de software
 - 🚀 Gosto de transformar ideias ambiciosas em projetos reais — às vezes com alguns bugs no caminho, para manter a humildade
